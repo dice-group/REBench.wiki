@@ -5,8 +5,8 @@ In the following wikis, we present a detail description of REBench (A relation e
 ***
 ### Contents
 [RELD](https://github.com/dice-group/REBench/wiki/RELD)
-Some Queries on RELD
-REBench
-REBench Connectiviy to RELD
-Running REBench CLI
-Performance in terms of Time
+[Some Queries on RELD](https://github.com/dice-group/REBench/wiki/qr)
+[REBench](https://github.com/dice-group/REBench/wiki/REBench)
+[REBench Connectiviy to RELD](https://github.com/dice-group/REBench/wiki/connectivity)
+[REBench CLI in action](https://github.com/dice-group/REBench/wiki/action)
+[Performance in terms of Time](https://github.com/dice-group/REBench/wiki/perf)
