@@ -1,0 +1,4 @@
+## REBench 
+ ****REBench**** uses Semantic Web technologies such as SPARQL, RDF input and RDF output. For this, purpose, **REBench** requires a relation extraction dataset that can queried using SPARQL query. Apart from that, ****REBench**** requires a large dataset, which makes the output of **REBench** more diverse for microbenchmarking. To the best of our knowledge, **RELD** is the largest dataset in terms of relations and sentences for relation extraction tasks. Therefore, **REBench** connects with **RELD**. 
+
+We use a local instance of Virtuoso with RELD data, and we recommend a local server for high performance, otherwise RELD is available as a live endpoint and can be used. 
