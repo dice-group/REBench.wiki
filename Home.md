@@ -6,7 +6,7 @@ In the following wikis, we present a detail description of **REBench** (Microben
 ### _Contents_
 > [RELD](https://github.com/dice-group/REBench/wiki/RELD)
 
-> [Some Queries on RELD](https://github.com/dice-group/REBench/wiki/qr)
+> [Some Queries on RELD](https://github.com/dice-group/REBench/wiki/RELD-Query)
 
 > [REBench](https://github.com/dice-group/REBench/wiki/REBench)
 
