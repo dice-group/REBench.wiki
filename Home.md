@@ -1,5 +1,5 @@
 # Welcome to the REBench wiki!
-In the following wikis, we present a detail description of REBench (A relation extraction microbenchmarking framework). We start with the introduction to our **RDF** based relation extraction dataset **RELD** then we discuss **REBench** its connectivity with **RELD** and step-by-step procedure of running **REBench**. In the output section, you can see the output of **REBench** after successfully run the framework. We also show the time consumption during producing the output.
+In the following wikis, we present a detail description of **REBench** (Microbenchmarking Framework for Relation Extraction Systems). We start with the introduction to our **RDF** based relation extraction dataset **RELD** then we discuss **REBench**, its connectivity with **RELD**, and step-by-step procedure of running **REBench**. In the output section, you can see the output of **REBench** after successfully running the framework. We also show the time consumption during producing the output.
 
 
 ***
