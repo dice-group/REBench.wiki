@@ -4,7 +4,7 @@ In the following wikis, we present a detail description of REBench (A relation e
 
 ***
 ### Contents
-RELD
+[RELD](https://github.com/dice-group/REBench/wiki/RELD)
 Some Queries on RELD
 REBench
 REBench Connectiviy to RELD
