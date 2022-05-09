@@ -3,4 +3,4 @@
   * [REBench](https://github.com/dice-group/REBench/wiki/REBench)
   * [REBench Connectiviy to RELD](https://github.com/dice-group/REBench/wiki/REBench-and-RELD-connectivity)
   * [REBench CLI in action](https://github.com/dice-group/REBench/wiki/REBench-cli-in-Action)
-  * [Performance in terms of Time](https://github.com/dice-group/REBench/wiki/perf)
+  * [Performance in terms of Time](https://github.com/dice-group/REBench/wiki/REBench-Performance)
