@@ -6,16 +6,15 @@ To run the **REBench** from CLI, follow the following step-by-step guide:
      
 3. User can make changes in the personalized query according to the system requirements. The default personalized query as follows:
 ```
-PREFIX reld : < https :// reld . dice - research . org / schema />
-SELECT DISTINCT ? rId ( AVG (? nToken ) as ? avgToken ) ( count (? ne ) as ? NE )
-#FROM < http :// reld . dice - research . org / NYT -FB >
+PREFIX reld:<https://reld.dice-research.org/schema/>
+SELECT DISTINCT ?rId (AVG(?nToken) as ?avgToken) (count(?ne) as ?NE)
 WHERE {
-? rId reld : hasSentence ? sentence .
-? sentence reld : hasSubject ? sub .
-? sentence reld : hasObject ? obj .
-? sentence reld : numOfTokens ? nToken .
-? sentence reld : numOfPunctuations ? numPunc .
-? sentence reld : hasNamedEntity ? ne .
+?rId reld:hasSentence ?sentence .
+?sentence reld:hasSubject ?sub .
+?sentence reld:hasObject ?obj .
+?sentence reld:numOfTokens ?nToken .
+?sentence reld:numOfPunctuations ?numPunc .
+?sentence reld:hasNamedEntity ?ne .
 }
 ```
 4. Run the following command in your terminal:
