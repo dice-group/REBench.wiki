@@ -45,7 +45,7 @@ relation.txt
 <https://reld.dice-research.org/resource/R-5494.0>
 ```
 We have provided a script which can extract the required data from the RELD dataset in clean Json format for the selected relations.
-6.(b) The feasible-exmp-10qa-benchmark.ttl file contain all the output data including relations, sentences, and features in .ttl format, like see [example]().
+6.(b) The feasible-exmp-10qa-benchmark.ttl file contain all the output data including relations, sentences, and features in .ttl format, like see [example](https://hobbitdata.informatik.uni-leipzig.de/REBench/feasible-exmp-bench-sample.ttl).
 
 [<-Prev](https://github.com/dice-group/REBench/wiki/REBench-and-RELD-connectivity) &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 [Next ->](https://github.com/dice-group/REBench/wiki/REBench-Performance)  
